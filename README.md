@@ -78,6 +78,9 @@ The playwright.config.ts defines:
 - Timeout settings
 - You can customize test retries, slow-motion, and headless mode there.
 
+## HTML Report
+![alt text](<Screenshot from 2025-08-23 15-04-13.png>)
+
 ## 👩‍💻 Author
 
 **Diahan Caroll Hudgson**
